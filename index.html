@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Vueling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/ea3042a44d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="header-nav-left">
+            <a href="#" class="header-button">Reservar</a>
+            <a href="#" class="header-button">Mis viajes</a>
+            <a href="#" class="header-button">Check-in</a>
+        </nav>
+        <img src="logo_vueling.png" alt="Vueling" class="header-logo">
+        <nav class="header-nav-right">
+            <a href="#" class="header-button">Ofertas</a>
+            <a href="#" class="header-button">Ayuda</a>
+            <a href="#" class="header-button accede">Accede</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <h1>LAS NEWS DE VUELING</h1>
+        <p>Apúntate a nuestra newsletter para que no se te escape nada.</p>
+    </main>
+
+    <section class="features">
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fa-solid fa-tag fa-2xl"></i>
+            </div>
+            <div class="feature-desc">
+                <p>Promociones especiales</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fa-solid fa-map-location-dot fa-2xl"></i>
+            </div>
+            <div class="feature-desc">
+                <p>Propuestas de destinos personalizadas</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fa-solid fa-newspaper fa-2xl"></i>
+            </div>
+            <div class="feature-desc">
+                <p>Novedades Vueling</p>
+            </div>
+        </div>
+    </section>
+    <div class="vueling-popup-overlay"></div>
+    
+    <div class="vueling-newsletter-popup">
+        <div class="vueling-popup-header">
+            <button class="vueling-popup-close" aria-label="Cerrar">
+                <i class="fa fa-close" aria-hidden="true"></i>
+            </button>
+            <div class="vueling-popup-logo">
+                <img src="logo_vueling.png" alt="Vueling" class="vueling-popup-logo-img">
+            </div>
+        </div>
+
+        <div class="vueling-popup-body">
+            <h2 class="vueling-popup-title">Suscríbete a nuestra newsletter</h2>
+            
+            <p class="vueling-popup-description">
+                No te pierdas nuestras ofertas exclusivas, destinos recomendados y todas las novedades de Vueling.
+            </p>
+
+            <form class="vueling-popup-form">
+                <input 
+                    type="email" 
+                    class="vueling-popup-input" 
+                    placeholder="Tu email"
+                    required
+                />
+                
+                <button type="submit" class="vueling-popup-button">
+                    Suscribirme
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
